@@ -42,6 +42,12 @@ docker compose --env-file ../.env up -d --build
 
 App: `http://localhost`
 
+## Live Deployment
+- Main App: `http://16.170.208.222`
+- Ubuntu Terminal: `http://16.170.208.222:7681/`
+- Debian Terminal: `http://16.170.208.222:7682/`
+- Amazon Linux Terminal: `http://16.170.208.222:7683/`
+
 ## Local Run (without Docker)
 ### Backend
 ```bash
