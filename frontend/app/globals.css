@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100;
+  background-image: radial-gradient(circle at top, rgba(49,127,120,0.35), transparent 55%);
+}
+
+.panel {
+  @apply rounded-xl border border-slate-800 bg-slate-900/70 backdrop-blur-sm;
+}
+
+.input {
+  @apply w-full rounded-md border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-100 focus:border-brand-400 focus:outline-none;
+}
+
+.btn {
+  @apply rounded-md px-4 py-2 text-sm font-medium transition;
+}
+
+.btn-primary {
+  @apply btn bg-brand-500 text-white hover:bg-brand-400;
+}
+
+.btn-muted {
+  @apply btn bg-slate-800 text-slate-100 hover:bg-slate-700;
+}

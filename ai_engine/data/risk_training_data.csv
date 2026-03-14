@@ -1,0 +1,13 @@
+status_code,response_length,indicator,severity
+200,12000,0.10,Low
+200,10000,0.20,Low
+200,9500,0.35,Medium
+200,8000,0.50,Medium
+500,7000,0.72,High
+500,6200,0.78,High
+500,5800,0.88,Critical
+200,4500,0.91,Critical
+403,3000,0.65,High
+200,13000,0.15,Low
+302,5000,0.42,Medium
+500,7600,0.83,Critical
